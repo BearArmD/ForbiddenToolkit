@@ -101,7 +101,7 @@ ExifTool path can also be set via the Browse button in the Exif tab.
 
 **Developer:** Bear  
 **Studio:** Forbidden Cheese Development  
-**Portfolio:** [sites.google.com/view/forbidden-cheese](https://sites.google.com/view/forbidden-cheese)  
+**Portfolio:** [beararmd.github.io](https://beararmd.github.io)  
 **Also by FC:** [ForbiddenReader](https://github.com/BearArmD/ForbiddenReader) — offline document-to-speech tool
 
 ---
